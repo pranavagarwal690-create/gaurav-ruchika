@@ -110,8 +110,8 @@ export const WEDDING_DATA: WeddingData = {
   googleMapsUrl: VENUE_MAPS_URL,
   venueEmbedQuery: "Imagine Resort, Sector B, Basant Kunj, Dubagga, Lucknow",
 
-  rsvpPhone: "919807753143",
-  rsvpPhoneDisplay: "+91 98077 53143",
+  rsvpPhone: "919696036496",
+  rsvpPhoneDisplay: "+91 96960 36496",
   rsvpNote:
     "Please let us know if you will be joining us — your reply opens directly on WhatsApp.",
   footerMessage:
